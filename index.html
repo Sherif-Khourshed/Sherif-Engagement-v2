@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c98fa0">
+  <title>Sherif & Mona | Engagement Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="scene">
+    <section class="reel" id="reel" aria-label="Engagement invitation">
+      <div class="reel-screen">
+        <p class="caption">You are invited to celebrate our engagement <span aria-hidden="true">🤍</span></p>
+        <div class="slides" id="slides">
+          <article class="slide slide-welcome active" data-slide="0">
+            <div class="floral-frame">
+              <span class="flower flower-a">✿</span>
+              <span class="flower flower-b">❀</span>
+              <span class="flower flower-c">✿</span>
+              <span class="flower flower-d">❀</span>
+              <span class="flower flower-e">✿</span>
+            </div>
+            <div class="welcome-copy">
+              <p class="eyebrow">WE ARE ENGAGED</p>
+              <h1>Sherif <small>&</small> Mona</h1>
+              <p class="invitation-line">Together with our families,<br>we invite you to celebrate</p>
+            </div>
+          </article>
+
+          <article class="slide slide-details" data-slide="1">
+            <div class="floral-frame">
+              <span class="flower flower-a">✿</span>
+              <span class="flower flower-b">❀</span>
+              <span class="flower flower-c">✿</span>
+              <span class="flower flower-d">❀</span>
+              <span class="flower flower-e">✿</span>
+            </div>
+            <div class="details-copy">
+              <p class="eyebrow">SAVE THE DATE</p>
+              <h2>Sherif <small>&</small> Mona</h2>
+              <div class="date-lockup">
+                <span>FRIDAY</span>
+                <strong>08</strong>
+                <span>JAN 2027</span>
+              </div>
+              <p class="time">7:00 PM</p>
+              <p class="venue">Bride's Home</p>
+            </div>
+          </article>
+
+          <article class="slide slide-countdown" data-slide="2">
+            <div class="floral-frame">
+              <span class="flower flower-a">✿</span>
+              <span class="flower flower-b">❀</span>
+              <span class="flower flower-c">✿</span>
+              <span class="flower flower-d">❀</span>
+              <span class="flower flower-e">✿</span>
+            </div>
+            <div class="countdown-copy">
+              <p class="eyebrow">COUNTDOWN</p>
+              <div class="countdown" aria-live="polite">
+                <div><strong id="days">156</strong><span>Days</span></div>
+                <div><strong id="hours">20</strong><span>Hours</span></div>
+                <div><strong id="minutes">30</strong><span>Mins</span></div>
+                <div><strong id="seconds">45</strong><span>Secs</span></div>
+              </div>
+              <p class="save-date">We can't wait to celebrate with you</p>
+            </div>
+          </article>
+        </div>
+
+        <nav class="slide-nav" aria-label="Invitation pages">
+          <button class="nav-dot active" data-target="0" aria-label="Welcome"></button>
+          <button class="nav-dot" data-target="1" aria-label="Event details"></button>
+          <button class="nav-dot" data-target="2" aria-label="Countdown"></button>
+        </nav>
+        <button class="next-button" id="nextButton" type="button" aria-label="Next invitation page">›</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
